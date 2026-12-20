@@ -1,0 +1,14 @@
+{
+  "final": null,
+  "test": {
+    "version": "0.1.0-alpha.2",
+    "notes": [
+      "Nouveau : importer la transcription d'une réunion Teams ou Zoom, ou un texte « Nom : phrase ».",
+      "Nouveau : importer l'enregistrement d'une réunion, son ou vidéo ; Diacta le transcrit sur ce PC.",
+      "Nouveau : un bouton « + » Nouvelle réunion regroupe l'écoute et les imports.",
+      "Corrigé : sans carte graphique dédiée, le texte en direct arrive bien plus vite."
+    ],
+    "url": "https://github.com/zeHalas/diacta-releases/releases/download/v0.1.0-alpha.2/Diacta-Setup-0.1.0-alpha.2.exe",
+    "sha256": "6f8e166e05913330b235d8b8f52778d18737575971df7e263c5560d04e93dbcd"
+  }
+}
