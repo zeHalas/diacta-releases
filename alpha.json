@@ -1,15 +1,15 @@
 {
   "final": null,
   "test": {
-    "version": "0.1.0-alpha.3",
+    "version": "0.1.0-alpha.4",
     "notes": [
-      "Nouveau : compte rendu « Point d'avancement client », pour les réunions où le client suit son projet : ce qui est validé, à corriger, hors périmètre initial, décisions et actions.",
-      "Corrigé : les dates dites sans année dans une réunion gardent la bonne année.",
-      "Corrigé : chaque action a sa propre case à cocher, même quand plusieurs reviennent à la même personne.",
-      "Corrigé : les échéances restent écrites comme elles ont été dites, sans date inventée.",
-      "Corrigé : les comptes rendus exportés en Word ou PDF n'affichent plus de lignes « --- » ni d'astérisques."
+      "Nouveau : sur un portable, les comptes rendus sont rédigés par un modèle plus juste (Gemma 4), qui prend moins de mémoire.",
+      "Nouveau : pendant que le modèle réfléchit, l'app affiche « Réflexion avant d'écrire… ».",
+      "Corrigé : une personne qui parle peu n'apparaît plus comme plusieurs personnes à la fin de l'appel.",
+      "Corrigé : « Validé » ne garde que ce que le client a validé sans condition.",
+      "Corrigé : les questions sur l'historique partent du dernier état d'un sujet."
     ],
-    "url": "https://github.com/zeHalas/diacta-releases/releases/download/v0.1.0-alpha.3/Diacta-Setup-0.1.0-alpha.3.exe",
-    "sha256": "7d10ad861e5f47af95cb23abf57686f5a540d91407ba3b1993f26eeca14e6967"
+    "url": "https://github.com/zeHalas/diacta-releases/releases/download/v0.1.0-alpha.4/Diacta-Setup-0.1.0-alpha.4.exe",
+    "sha256": "ae0ae6509d6ff9daf26182d6212de6db9bdc72e6b35e68ece21cb2c8698e2249"
   }
 }
