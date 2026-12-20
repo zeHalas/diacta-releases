@@ -1,14 +1,15 @@
 {
   "final": null,
   "test": {
-    "version": "0.1.0-alpha.2",
+    "version": "0.1.0-alpha.3",
     "notes": [
-      "Nouveau : importer la transcription d'une réunion Teams ou Zoom, ou un texte « Nom : phrase ».",
-      "Nouveau : importer l'enregistrement d'une réunion, son ou vidéo ; Diacta le transcrit sur ce PC.",
-      "Nouveau : un bouton « + » Nouvelle réunion regroupe l'écoute et les imports.",
-      "Corrigé : sans carte graphique dédiée, le texte en direct arrive bien plus vite."
+      "Nouveau : compte rendu « Point d'avancement client », pour les réunions où le client suit son projet : ce qui est validé, à corriger, hors périmètre initial, décisions et actions.",
+      "Corrigé : les dates dites sans année dans une réunion gardent la bonne année.",
+      "Corrigé : chaque action a sa propre case à cocher, même quand plusieurs reviennent à la même personne.",
+      "Corrigé : les échéances restent écrites comme elles ont été dites, sans date inventée.",
+      "Corrigé : les comptes rendus exportés en Word ou PDF n'affichent plus de lignes « --- » ni d'astérisques."
     ],
-    "url": "https://github.com/zeHalas/diacta-releases/releases/download/v0.1.0-alpha.2/Diacta-Setup-0.1.0-alpha.2.exe",
-    "sha256": "6f8e166e05913330b235d8b8f52778d18737575971df7e263c5560d04e93dbcd"
+    "url": "https://github.com/zeHalas/diacta-releases/releases/download/v0.1.0-alpha.3/Diacta-Setup-0.1.0-alpha.3.exe",
+    "sha256": "7d10ad861e5f47af95cb23abf57686f5a540d91407ba3b1993f26eeca14e6967"
   }
 }
